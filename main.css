@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none
+}
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: o 20px;
+}
+
+.navegetion{
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+}
+.header{
+    padding: 45px 0;
+    background-color: white;
+}
+.header__lang{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.select{
+    background-color: transparent;
+    border: none;
+    font-size: 25px;
+}
+
+option{
+    font-family: "Inter";
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.hero{
+    padding: 50px o;
+}
+.hero__wrapper{
+    width: 700px;
+    border: 1px solid wheat;
+    border-radius: 50px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: beige;
+}
+.hero__top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.hero__exit{
+    background-color: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    font-size: 25px;
+    color: orangered;
+    font-weight: 900;
+     font-family: "Inter";
+}
+.hero__title{
+    text-align: center;
+    font-family: "Inter";
+    color: #0E0D5D;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+.microsoft{
+    width: 255px;
+    height: 54px;
+    background-color:#FFFFFF ;
+    border-radius: 20px;
+    border: 2px solid purple;
+    
+    
+}
+.microso{
+     width: 255px;
+    height: 54px;
+    background-color:#F5F5F5 ;
+    border-radius: 20px;
+      
+}
+.but{
+    display: flex;
+    justify-content: center; 
+    gap: 1px;
+    margin-top: 30px;
+}
+.input{
+   margin-top: 20px;
+ font-family: "Inter";
+  width: 533px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.class{
+    font-weight: 25px;
+       width: 533px;
+    height: 70px;
+        border-radius: 7px;
+margin: top;
+
+padding: 20px;
+border: none;
+margin-top: 30px;
+
+}
+.clas{
+
+        font-weight: 25px;
+       width: 533px;
+    height: 70px;
+        border-radius: 7px;
+margin: top;
+margin: 0 auto;
+padding: 20px;
+border: none;
+}
+.QR{
+   font-family: "Inter";
+text-align: center;
+color: #000000A3;
+}
+.website{
+    width: 202px;
+    height: 67px;
+    background-color: #F69E86;
+    color: white;
+    border-radius: 20px;
+    font-size: 24px;
+    border: none;
+    transition: 0.5s ease-in-out;
+}
+.muck{
+display: flex;
+justify-content: flex-end;
+}
+.website:hover{
+  background-color: orangered;
+
+}
+
+
